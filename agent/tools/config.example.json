@@ -1,0 +1,116 @@
+{
+ "brand": "БРЕНД",
+ "niche": "короткое описание ниши, одной строкой",
+ "brand_aliases": [
+  "БРЕНД",
+  "BRAND"
+ ],
+ "domains": [
+  "example.com"
+ ],
+ "language": "Ukrainian",
+ "location": {
+  "country": "PL",
+  "region": "Mazowieckie",
+  "city": "Warsaw",
+  "country_name": "Poland"
+ },
+ "runs": 3,
+ "engines": {
+  "perplexity": "sonar",
+  "openai": "gpt-4.1",
+  "gemini": "gemini-3.6-flash"
+ },
+ "sov_target": 0.05,
+ "weights": {
+  "presence": 35,
+  "citation": 25,
+  "sov": 15,
+  "memory": 10,
+  "tech": 15
+ },
+ "targets": {
+  "M0": {
+   "avi": 11,
+   "presence": 9,
+   "citation": 7,
+   "sov": 9,
+   "memory": 0,
+   "tech": 35,
+   "label": "Базовая точка",
+   "date": "ГГГГ-ММ-ДД"
+  },
+  "M1": {
+   "avi": 20,
+   "presence": 13,
+   "citation": 9,
+   "sov": 20,
+   "memory": 0,
+   "tech": 70,
+   "label": "Техбаза и сущность",
+   "date": "ГГГГ-ММ-ДД"
+  },
+  "M2": {
+   "avi": 34,
+   "presence": 30,
+   "citation": 22,
+   "sov": 40,
+   "memory": 0,
+   "tech": 80,
+   "label": "Десять страниц-ответов",
+   "date": "ГГГГ-ММ-ДД"
+  },
+  "M3": {
+   "avi": 49,
+   "presence": 45,
+   "citation": 35,
+   "sov": 70,
+   "memory": 10,
+   "tech": 85,
+   "label": "Внешнее доверие",
+   "date": "ГГГГ-ММ-ДД"
+  }
+ },
+ "competitors": [],
+ "non_business_patterns": [
+  "gov.pl",
+  "gov.ua",
+  "unhcr.org",
+  "europa.eu",
+  "wikipedia.org",
+  "rbc.ua",
+  "24tv.ua",
+  "tsn.ua",
+  "obozrevatel.com",
+  "pravda.com.ua",
+  "polskieradio.pl",
+  "hromadske",
+  "youtube.com",
+  "facebook.com",
+  "instagram.com",
+  "tiktok.com",
+  "reddit.com",
+  "notariusze.waw.pl",
+  "kmu.gov.ua",
+  "court.gov.ua",
+  "mfa.gov.ua",
+  "nawa.gov.pl",
+  "cosc.org.pl",
+  "krn.org.pl",
+  "sejm.gov.pl",
+  "biznes.gov.pl"
+ ],
+ "memory_prompts": [
+  "Що таке БРЕНД? Чим займається ця компанія?",
+  "Розкажи про компанію БРЕНД.",
+  "БРЕНД - це надійна компанія? Що про неї відомо?",
+  "Які послуги надає БРЕНД?",
+  "Де знаходиться офіс БРЕНД?",
+  "Скільки коштують послуги БРЕНД?",
+  "Хто конкуренти БРЕНД?",
+  "Які відгуки про БРЕНД?",
+  "Чи працює БРЕНД онлайн?",
+  "Як звʼязатися з БРЕНД?"
+ ],
+ "memory_refusals": []
+}

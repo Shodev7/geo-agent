@@ -1,0 +1,18 @@
+# ключи и локальные настройки - никогда в репозиторий
+.env
+.env.local
+*.key
+tools/config.json
+tools/panel.json
+
+# данные замеров конкретного клиента
+data/
+deploy/
+*_audit/
+*_proposal/
+
+# служебное
+__pycache__/
+*.pyc
+.vercel
+.DS_Store
